@@ -1,0 +1,6 @@
+node_modules
+.next
+src/astryx-themes.ts
+src/themes/**/*.js
+src/themes/**/*.css
+src/themes/**/*.d.ts

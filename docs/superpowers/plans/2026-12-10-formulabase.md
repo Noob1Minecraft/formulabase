@@ -6,12 +6,15 @@
 **Spec:** ../specs/2026-12-10-formulabase-design.md
 
 ## Constraints
+
 40+ формул; 24+ задач; 8+ калькуляторов. Без платежей, обязательной регистрации, базы и платных сервисов. Отдельная папка и репозиторий.
 
 ## Review Focus
+
 Пустой и некорректный ввод; недоступный localStorage; повторная отправка ответа; утечка ключей в клиент; мобильная прокрутка.
 
 ## Tasks
+
 - [ ] Scaffold: pinned dependencies, lint/typecheck/test/build scripts, separate git history.
 - [ ] Content and domain: tests for catalog count, rendered math, independent examples, all calculator valid/domain cases; implement src/lib/catalog.ts and calculators.ts.
 - [ ] API: tests for public quiz payload, correct/incorrect/comma/tolerance/invalid answers; implement server-only questions and route handlers.
