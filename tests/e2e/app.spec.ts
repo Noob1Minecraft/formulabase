@@ -161,7 +161,7 @@ test('all public pages and backend endpoints are available anonymously', async (
   ]) {
     const response = await page.goto(path);
     expect(response?.status()).toBe(200);
-    await expect(page.locator('h1')).toBeVisible();
+    await expect(page.locator('h1:visible')).toHaveCount(1);
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth),
     ).toBe(true);

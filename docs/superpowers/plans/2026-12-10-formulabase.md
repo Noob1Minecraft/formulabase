@@ -15,11 +15,11 @@
 
 ## Tasks
 
-- [ ] Scaffold: pinned dependencies, lint/typecheck/test/build scripts, separate git history.
-- [ ] Content and domain: tests for catalog count, rendered math, independent examples, all calculator valid/domain cases; implement src/lib/catalog.ts and calculators.ts.
-- [ ] API: tests for public quiz payload, correct/incorrect/comma/tolerance/invalid answers; implement server-only questions and route handlers.
-- [ ] UI: shell, catalog, detail, favorites, trainer, pricing, calculators, progress; browser tests for filters, persistence, theme, full quiz, retry and mobile.
-- [ ] Verification: lint, typecheck, unit/API tests, production build, browser checks, review client artifacts for answer leakage.
-- [ ] Publish: reviewed public repository, free Vercel deployment, anonymous production checks, README and Russian report.
+- [x] Scaffold: pinned dependencies, lint/typecheck/test/build scripts, separate git history.
+- [x] Content and domain: tests for catalog count, rendered math, independent examples, all calculator valid/domain cases; implement src/lib/catalog.ts and calculators.ts.
+- [x] API: tests for public quiz payload, correct/incorrect/comma/tolerance/invalid answers; implement server-only questions and route handlers.
+- [x] UI: shell, catalog, detail, favorites, trainer, pricing, calculators, progress; browser tests for filters, persistence, theme, full quiz, retry and mobile.
+- [x] Verification: lint, typecheck, unit/API tests, production build, browser checks, review client artifacts for answer leakage.
+- [x] Publish: reviewed public repository, free Vercel deployment, anonymous production checks, README and Russian report.
 
 Execution: autonomous inline, as requested. Each deliverable committed separately; tests precede domain implementation. Deployment authorization supplied in the original request.
