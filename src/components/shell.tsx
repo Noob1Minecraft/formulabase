@@ -85,7 +85,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
               </button>
             </header>
             <header className="mobile-header">
-              {brand}
               <nav aria-label="Навигация">
                 {nav.map((n) => (
                   <Link

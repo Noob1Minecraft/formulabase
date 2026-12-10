@@ -1,10 +1,8 @@
 /** @type {import('@astryxdesign/cli/authoring').ThemeDoc} */
-const themeDoc = {
+export default {
   type: 'theme',
   name: 'formulabase',
   displayName: 'FormulaBase',
   description: 'Indigo academic theme, light and graphite dark.',
   maintained: false,
 };
-
-export default themeDoc;

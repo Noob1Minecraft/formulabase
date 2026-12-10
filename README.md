@@ -4,6 +4,8 @@
 
 Публичный репозиторий: https://github.com/Noob1Minecraft/formulabase
 
+Работающее приложение и backend API: https://formulabase-sable.vercel.app
+
 ## Возможности
 
 - Алгебра, геометрия, тригонометрия и физика: по 10 формул. В каждой — KaTeX, переменные, единицы, ограничения и решённый пример.

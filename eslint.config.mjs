@@ -4,5 +4,12 @@ import nextTs from 'eslint-config-next/typescript';
 export default defineConfig([
   ...nextVitals,
   ...nextTs,
-  globalIgnores(['.next/**', 'next-env.d.ts', 'src/themes/**/*.d.ts', 'playwright-report/**', 'test-results/**']),
+  { files: ['src/themes/**/*.doc.mjs'], rules: { 'import/no-anonymous-default-export': 'off' } },
+  globalIgnores([
+    '.next/**',
+    'next-env.d.ts',
+    'src/themes/**/*.d.ts',
+    'playwright-report/**',
+    'test-results/**',
+  ]),
 ]);

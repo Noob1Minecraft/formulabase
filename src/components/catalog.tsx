@@ -125,7 +125,6 @@ export function Catalog({
             placeholder="Поиск по названию, символу или теме"
             aria-label="Поиск формул"
           />
-          <kbd>/</kbd>
         </label>
         <nav className="filters" aria-label="Разделы">
           {categories.map((c) => (
